@@ -18,7 +18,7 @@
     "@fuma-comment/server": "^1.2.1",
     "@fumadocs/content-collections": "1.1.8",
     "@uploadthing/react": "^7.3.0",
-    "better-auth": "^1.2.4",
+    "better-auth": "^1.4.2",
     "drizzle-orm": "^0.40.1",
     "feed": "^4.2.2",
     "fumadocs-core": "15.1.0",
