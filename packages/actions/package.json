@@ -34,7 +34,7 @@
     "@rollup/plugin-typescript": "^12.1.1",
     "@rollup/plugin-multi-entry": "^6.0.1",
     "@types/node": "^20.17.24",
-    "rollup": "^4.35.0",
+    "rollup": "^4.59.0",
     "typescript": "^5.8.2"
   }
 }
